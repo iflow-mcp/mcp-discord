@@ -1,5 +1,5 @@
 [project]
-name = "mcp-discord"
+name = "iflow-mcp_mcp-discord"
 version = "0.1.0"
 description = "Discord integration for Model Context Protocol"
 authors = [
